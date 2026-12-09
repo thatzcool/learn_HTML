@@ -7,13 +7,43 @@
     <title>표 만들기 4</title>
   </head>
   <body>
-    <table>
-      
-      <!-- ★ thead : 머리 구역 (열 제목 줄) -->
-     
-      <!-- ★ tbody : 본문 구역 (실제 데이터) -->
-     
-      <!-- ★ tfoot : 바닥 구역 (합계 · 요약) -->
+      <table>
+      <!-- ★ caption은 표 전체의 제목  반드시 table 태그의 첫 자식으로 등록  -->
+       <caption>코린이 카페 주문 내역</caption>
+       <thead>
+      <tr>
+        <!-- th : 제목 칸 (굵게 + 가운데 정렬이 기본) -->
+        <th>메뉴</th>
+        <th>수량</th>
+        <th>금액</th>
+      </tr>
+      </thead>
+      <!-- 내용 행은 그대로 td -->
+       <tbody>
+      <tr>
+        <td>아이스 아메리카노</td>
+        <td>2</td>
+        <td>9,000원</td>
+      </tr>
+      <tr>
+        <td>카페라떼</td>
+        <td>1</td>
+        <td>4,500원</td>
+      </tr>
+      <tr>
+        <td>치즈 케이크</td>
+        <td>1</td>
+        <td>5,500원</td>
+      </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>합계</td>
+          <td>4</td>
+          <td>19,000</td>
+        </tr>
+      </tfoot>
+    </table>
       
   </body>
 <!--
